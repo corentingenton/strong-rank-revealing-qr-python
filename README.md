@@ -31,7 +31,7 @@ factors** before the function returns.
 pip install git+https://github.com/corentingenton/strong-rank-revealing-qr-python
 ```
 
-Requires Python ≥ 3.9, NumPy ≥ 1.22, SciPy ≥ 1.8.
+Requires Python ≥ 3.10, NumPy ≥ 1.22, SciPy ≥ 1.8.
 
 ## Quick start
 

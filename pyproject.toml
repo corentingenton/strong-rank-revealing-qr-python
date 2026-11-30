@@ -7,7 +7,7 @@ name = "srrqr"
 version = "0.1.0"
 description = "Strong rank-revealing QR factorization (Gu & Eisenstat, 1996): column subset selection, interpolative decomposition, low-rank approximation"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Corentin Genton" }]
 keywords = ["linear algebra", "QR", "rank-revealing QR", "strong RRQR", "sRRQR", "interpolative decomposition", "column subset selection", "low-rank approximation"]
