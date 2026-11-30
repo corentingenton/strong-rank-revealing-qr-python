@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / notebooks
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Original semester-project files (old version, kept locally only)
+Semester_project/

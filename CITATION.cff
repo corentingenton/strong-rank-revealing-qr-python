@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below (and the original paper by Gu & Eisenstat)."
+title: "Strong Rank-Revealing QR (SRRQR) in Python"
+type: software
+authors:
+  - family-names: Genton
+    given-names: Corentin
+repository-code: "https://github.com/corentingenton/strong-rank-revealing-qr-python"
+license: MIT
+version: 0.1.0
+keywords:
+  - strong rank-revealing QR
+  - rank-revealing QR
+  - column subset selection
+  - interpolative decomposition
+  - low-rank approximation
+  - numerical linear algebra
+references:
+  - type: article
+    authors:
+      - family-names: Gu
+        given-names: Ming
+      - family-names: Eisenstat
+        given-names: Stanley C.
+    title: "Efficient algorithms for computing a strong rank-revealing QR factorization"
+    journal: "SIAM Journal on Scientific Computing"
+    volume: 17
+    issue: 4
+    start: 848
+    end: 869
+    year: 1996
+    doi: "10.1137/0917055"
