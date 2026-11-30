@@ -119,6 +119,12 @@ Master in Computational Science and Engineering at
 certification) and packaged with the help of
 [Claude](https://claude.ai) (Anthropic).
 
+The semester project was supervised by
+[Prof. Laura Grigori](https://people.epfl.ch/laura.grigori)
+([HPNALGS chair](https://www.epfl.ch/labs/hpnalgs/), EPFL) and
+[Zhipeng Xue](https://people.epfl.ch/zhipeng.xue), whom I thank for their
+guidance and their help in correcting the implementation.
+
 **Disclaimer.** The code is extensively tested (every guarantee of the
 factorization is checked from scratch on the returned factors), but it may
 still contain mistakes. It is provided "as is", without warranty of any kind.
@@ -139,6 +145,10 @@ if you wish, this repository (GitHub's *"Cite this repository"* button uses
 * X. Xing, *Strong rank revealing QR decomposition* (MATLAB), MATLAB Central
   File Exchange 69139 — reference implementation that inspired the
   interchange step.
+* L. Grigori and Z. Xue, *Randomized strong rank-revealing QR for column
+  subset selection and low-rank matrix approximation*,
+  [arXiv:2503.18496](https://arxiv.org/abs/2503.18496), 2025 — the
+  sketch-and-select approach behind `randomized_srrqr`.
 
 ## License
 
